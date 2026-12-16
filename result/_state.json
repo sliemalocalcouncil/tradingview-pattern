@@ -989,15 +989,15 @@
     "trigger": 66.135
   },
   "CARR::double_bottom": {
-    "invalid_below": 50.846488,
+    "invalid_below": 49.2894,
     "monitored_until": null,
-    "state": "absent",
-    "trigger": 57.165
+    "state": "invalidated",
+    "trigger": 51.36
   },
   "CARR::vcp": {
     "invalid_below": 48.993900000000004,
     "monitored_until": null,
-    "state": "forming",
+    "state": "absent",
     "trigger": 55.27
   },
   "CBAN::ascending_triangle": {
@@ -2363,20 +2363,20 @@
     "trigger": 98.7
   },
   "HQY::bull_flag": {
-    "invalid_below": 95.1116,
+    "invalid_below": 94.87519999999999,
     "state": "absent",
     "trigger": 102.74
   },
   "HQY::cup_with_handle": {
-    "invalid_below": 95.1116,
+    "invalid_below": 94.4221,
     "monitored_until": null,
     "state": "absent",
     "trigger": 102.89
   },
   "HQY::double_bottom": {
-    "invalid_below": 94.90474999999999,
+    "invalid_below": 95.84049999999999,
     "monitored_until": null,
-    "state": "forming",
+    "state": "absent",
     "trigger": 102.89
   },
   "HQY::high_tight_pullback": {
@@ -4194,14 +4194,14 @@
     "trigger": 116.0
   },
   "RBRK::bull_flag": {
-    "invalid_below": 98.6773,
+    "invalid_below": 97.062491,
     "state": "absent",
-    "trigger": 121.41
+    "trigger": 115.1266
   },
   "RBRK::double_bottom": {
-    "invalid_below": 96.53,
-    "state": "absent",
-    "trigger": 122.229
+    "invalid_below": 97.062491,
+    "state": "forming",
+    "trigger": 109.31
   },
   "RBRK::high_tight_pullback": {
     "invalid_below": 132.47265000000002,
@@ -4809,6 +4809,11 @@
   "V::ascending_triangle": {
     "invalid_below": 419.413,
     "monitored_until": null,
+    "state": "forming",
+    "trigger": 441.49
+  },
+  "V::base_on_base": {
+    "invalid_below": 394.723975,
     "state": "forming",
     "trigger": 441.49
   },
